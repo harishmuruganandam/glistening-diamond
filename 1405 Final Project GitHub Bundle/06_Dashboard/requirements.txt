@@ -1,7 +1,0 @@
-streamlit
-numpy
-plotly
-pandas
-scipy
-pingouin
-statsmodels
