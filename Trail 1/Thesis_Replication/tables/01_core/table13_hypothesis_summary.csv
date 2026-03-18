@@ -1,0 +1,7 @@
+hypothesis,thesis_claim,result,key_stat
+H1,CSI decreases affective commitment,Supported,"U = 25164.5, p < .001, rrb = -0.258"
+H2,CSI decreases normative commitment,Supported,"U = 26782, p < .001, rrb = -0.339"
+H3,CSI does not decrease continuance commitment,Not supported,"U = 23455, p 0.001, BF10 = 17.73"
+H4a,Job satisfaction moderates CSI -> AC,Supported,"b = -0.092, p = < .001"
+H4b,Job satisfaction moderates CSI -> NC,Supported,"b = -0.068, p = < .001"
+H4c,Job satisfaction does not moderate CSI -> CC,Supported,"b = -0.010, p = 0.603"

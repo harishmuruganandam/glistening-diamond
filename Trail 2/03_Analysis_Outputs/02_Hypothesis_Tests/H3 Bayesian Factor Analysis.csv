@@ -1,0 +1,2 @@
+Hypothesis,DV,N_treatment,N_control,Mean_treatment,Mean_control,Mean_diff_treat_minus_control,Bayesian_t_statistic,p_two_tailed,BF10,Bayes_factor_interpretation
+H3,oc_continuance_mean,199,201,3.9359,4.3706,-0.4347,-3.2595,0.001212,17.737,Strong evidence for H1

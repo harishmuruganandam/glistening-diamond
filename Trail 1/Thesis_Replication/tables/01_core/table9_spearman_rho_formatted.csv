@@ -1,0 +1,6 @@
+variable,Irresponsibility Index,AC,NC,CC,JS
+Irresponsibility Index,–,,,,
+AC,-0.31***,–,,,
+NC,-0.39***,0.84***,–,,
+CC,-0.16**,0.36***,0.41***,–,
+JS,-0.13**,0.47***,0.44***,0.02,–

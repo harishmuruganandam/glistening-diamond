@@ -1,0 +1,13 @@
+Group,Measure,Alpha
+Control,Job Satisfaction,0.9219029875630135
+Control,CSI Harm,0.9452494004187262
+Control,CSI Moral Violation,0.9614917556875323
+Control,OC Affective,0.9080076940981103
+Control,OC Normative,0.8496362882963151
+Control,OC Continuance,0.7513186609652203
+Treatment,Job Satisfaction,0.9243785481196798
+Treatment,CSI Harm,0.9163879363404558
+Treatment,CSI Moral Violation,0.8900502433431268
+Treatment,OC Affective,0.8478183458285147
+Treatment,OC Normative,0.8478608366608743
+Treatment,OC Continuance,0.8066925425060054

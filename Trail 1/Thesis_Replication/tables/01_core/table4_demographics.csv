@@ -1,0 +1,14 @@
+section,category,n,pct
+Gender,Male,240,60.0
+Gender,Female,158,39.5
+Gender,Other,2,0.5
+Age,18-29,96,24.06
+Age,30-39,123,30.83
+Age,40-49,74,18.55
+Age,50-59,81,20.3
+Age,60-69,23,5.76
+Age,70+,2,0.5
+Tenure (years),0-2,88,22.11
+Tenure (years),3-5,109,27.39
+Tenure (years),6-10,93,23.37
+Tenure (years),11+,108,27.14

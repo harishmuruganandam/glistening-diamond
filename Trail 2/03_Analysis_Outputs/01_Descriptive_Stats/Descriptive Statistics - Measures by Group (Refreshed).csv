@@ -1,0 +1,19 @@
+Group,Measure,N,Mean,Median,SD,Alpha
+CSI_Treatment,Job Satisfaction (Overall),199,4.6442,5.0,1.5575,0.9244
+CSI_Treatment,CSI Harm,199,5.8668,6.0,0.9497,0.9164
+CSI_Treatment,CSI Moral Violation,199,6.4786,6.75,0.6556,0.8901
+CSI_Treatment,OC Affective,199,2.897,2.75,1.2861,0.8478
+CSI_Treatment,OC Normative,199,2.7915,2.75,1.2257,0.8479
+CSI_Treatment,OC Continuance,199,3.9359,4.0,1.325,0.8067
+CSI_Treatment,Severity,199,5.5729,6.0,1.0461,
+CSI_Treatment,Age,199,41.0,39.0,12.4276,
+CSI_Treatment,Tenure,196,9.1097,6.0,8.8606,
+Compliant_Control,Job Satisfaction (Overall),201,4.9234,5.2,1.4556,0.9219
+Compliant_Control,CSI Harm,201,1.949,1.75,1.1606,0.9452
+Compliant_Control,CSI Moral Violation,201,1.9055,1.5,1.145,0.9615
+Compliant_Control,OC Affective,201,3.6244,3.5,1.6576,0.908
+Compliant_Control,OC Normative,201,3.653,3.75,1.4709,0.8496
+Compliant_Control,OC Continuance,201,4.3706,4.25,1.3424,0.7513
+Compliant_Control,Severity,0,,,,
+Compliant_Control,Age,201,38.9652,36.0,11.5816,
+Compliant_Control,Tenure,198,8.0712,6.0,7.1421,

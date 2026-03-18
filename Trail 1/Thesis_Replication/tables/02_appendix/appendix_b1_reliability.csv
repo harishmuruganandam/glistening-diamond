@@ -1,0 +1,7 @@
+variable,estimate,std_error,lower_95_ci,upper_95_ci
+Affective Commitment,0.8892627192687679,,0.87,0.906
+Normative Commitment,0.8614037578738479,,0.838,0.882
+Continuance Commitment,0.7831865315360728,,0.746,0.816
+Job Satisfaction,0.9237746444398115,,0.911,0.935
+Harm,0.9850157962988604,,0.982,0.987
+Moral Violation,0.991953220459932,,0.991,0.993

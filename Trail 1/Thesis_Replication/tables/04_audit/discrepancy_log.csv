@@ -1,0 +1,7 @@
+item,status,detail
+Appendix A pre-test,Not reproduced,No separate pre-test dataset was found in the project workspace.
+Table 5 industry distribution,Mismatch,The safe CSV's current Industry categories are much more anonymized than the thesis table.
+Table 6 Job Satisfaction alpha,Mismatch,Computed alpha from five items = 0.924; thesis Table 6 prints 0.88.
+Table 6 Irresponsibility Index alpha,Mismatch,Computed alpha from harm and moral-violation means = 0.976; thesis Table 6 prints 0.91.
+Table 7 Job Satisfaction p-value,Direction-sensitive,One-sided p in the non-supported direction = 0.955; two-sided p = 0.090.
+Regression sample size,Approximate match,Full cleaned sample = 400; thesis appendices use n = 395; closest match comes from excluding 5 non-plain tenure rows.

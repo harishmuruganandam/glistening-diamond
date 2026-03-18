@@ -1,0 +1,4 @@
+Hypothesis,DV,N_used,R2_M1_controls,R2_M2_add_main_effects,R2_M3_add_interaction,DeltaR2_M2_vs_M1,DeltaR2_M3_vs_M2,Fchange_p_M2_vs_M1,Fchange_p_M3_vs_M2,Interaction_beta_M3,Interaction_p_M3,Interaction_CI95_low,Interaction_CI95_high,Decision
+H4a,oc_affective_mean,394,0.0287,0.3226,0.3735,0.2938,0.0509,0.0,0.0,-0.463,0.0,-0.6255,-0.3005,Supported
+H4b,oc_normative_mean,394,0.0104,0.2951,0.3343,0.2847,0.0392,0.0,3e-06,-0.3776,3e-06,-0.5334,-0.2218,Supported
+H4c,oc_continuance_mean,394,0.0142,0.0436,0.0441,0.0294,0.0005,0.002883,0.648384,-0.041,0.648384,-0.2177,0.1357,Supported (No significant interaction)

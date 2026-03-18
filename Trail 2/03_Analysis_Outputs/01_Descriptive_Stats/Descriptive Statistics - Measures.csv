@@ -1,0 +1,10 @@
+Measure,SampleSize_N,Mean,Median,StdDev,Cronbach_Alpha,Alpha_N_complete_cases
+Job Satisfaction (Overall),400,4.7845,5.0,1.5117,0.9238,400.0
+CSI Harm,400,3.8981,4.125,2.2293,0.985,400.0
+CSI Moral Violation,400,4.1806,4.875,2.4722,0.992,400.0
+OC Affective,400,3.2625,3.0,1.5267,0.8893,400.0
+OC Normative,400,3.2244,3.0,1.4199,0.8614,400.0
+OC Continuance,400,4.1544,4.25,1.3497,0.7832,400.0
+Severity,199,5.5729,6.0,1.0461,,
+Age,400,39.9775,37.0,12.038,,
+Tenure,394,8.5878,6.0,8.0496,,

@@ -1,0 +1,6 @@
+excluded_row_index,tenure_years,age_years_num,gender_cat,group_assignment
+76,2 months,27,2,Compliant_Control
+293,1 year,32,1,Compliant_Control
+315,2 mothns,29,2,Compliant_Control
+334,5 years,33,2,CSI_Treatment
+348,<1,29,2,CSI_Treatment
